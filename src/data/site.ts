@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "Won Design Studio",
   shortName: "WDS",
-  url: "https://wondesign.studio",
+  url: "https://wondesignstudio.site",
   consultationPhone: {
     display: "010-3991-9389",
     href: "tel:+821039919389",
