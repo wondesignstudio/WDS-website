@@ -5,6 +5,7 @@ import { AnalyticsPreferenceReset } from "@/components/analytics/analytics-prefe
 import { ManagedLegalPage } from "@/components/legal/managed-legal-page";
 import { ArrowIcon, PageHero, SiteFrame } from "@/components/site";
 import styles from "@/components/site/site.module.css";
+import { siteConfig } from "@/data/site";
 import { createPageMetadata } from "@/lib/metadata";
 import { getPublishedLegalDocument } from "@/lib/content/public";
 
@@ -197,7 +198,7 @@ export default async function PrivacyPage() {
                     <br />
                     이메일: <a href="mailto:wondesign01@gmail.com">wondesign01@gmail.com</a>
                     <br />
-                    전화: <a href="tel:+821039919389">010-3991-9389</a>
+                    전화: <a href={siteConfig.consultationPhone.href}>{siteConfig.consultationPhone.display}</a>
                   </p>
                   <p className={styles.privacyNote}>
                     개인정보 침해에 대한 상담이나 신고가 필요하면 개인정보침해

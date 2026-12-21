@@ -59,7 +59,7 @@ NEXT_PUBLIC_PUBLISH_MARKETING_CATNIP=false
 
 - Supabase service role key, Resend key, HMAC secret와 cron secret는 서버 전용으로 유지합니다.
 - `CONTACT_NOTIFICATION_TO`와 `CONTACT_CONFIRMATION_REPLY_TO`에는 승인된 내부 주소를 Vercel에서만 등록합니다.
-- 현재 승인된 내부 주소는 `wondesign01@gmail.com`이며, 공개 Contact 페이지의 전화 대체 채널은 `010-3991-9389`입니다.
+- 현재 승인된 내부 주소는 `wondesign01@gmail.com`이며, 공개 Contact 페이지의 전화 대체 채널은 `010-5551-9389`입니다.
 - `EMAIL_SUBJECT_PREFIX`는 Preview에서 `[PREVIEW] `, Production에서는 빈 값으로 둡니다.
 - Hobby 배포에서는 이메일 재시도 cron을 매일 00:00 UTC에 실행합니다. 더 짧은 재시도 주기가 필요하면 Pro 전환 후 일정을 조정합니다.
 
