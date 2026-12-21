@@ -1,3 +1,5 @@
+import { siteConfig } from "@/data/site";
+
 import type { LegalDocumentType } from "./schema";
 
 export const LEGAL_DOCUMENT_LABELS: Record<LegalDocumentType, string> = {
@@ -64,7 +66,7 @@ WDS는 접근 권한 제한, 관리자 인증과 접근 통제, 전송 구간 �
 
 이메일: wondesign01@gmail.com
 
-전화: 010-3991-9389
+전화: ${siteConfig.consultationPhone.display}
 
 ## 12. 방침 변경 안내
 
@@ -98,7 +100,7 @@ WDS는 웹사이트에 정확한 정보를 제공하기 위해 노력합니다. 
 
 이메일: wondesign01@gmail.com
 
-전화: 010-3991-9389`;
+전화: ${siteConfig.consultationPhone.display}`;
 
 export const LEGAL_DOCUMENT_TEMPLATES: Record<LegalDocumentType, string> = {
   privacy: privacyTemplate,
